@@ -19,65 +19,97 @@ All in all, child workspaces are a powerful feature that allows you to manage yo
 
 ## Child workspace creation
 
-Users with `Global Administrator` and `Administrator` roles have the authority to create child workspaces. If we want a user with custom role to be able to create new workspaces, this role must contain `Add workspace` permission in `Workspace permissions`.
+To be able to manage child workspaces user must have certain permissions. If we go to the `Settings → Users → Security roles` and click `Add role` we can choose which workspace permissions a user can have. In order for the user to just see and access `Child workspaces` settings option on the sidebar a `List workspace data` permission must be added. For child workspaces creation user will need `Add workspace` permission.
 
-img
+<p align="center">
+   <img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.001.png').default} />;
+</p>
 
-To create child workspace go to `Settings → Child workspaces.` in the root workspace and click `Create new workspace.` button.
+User with `Global Administrator` role of the root workspace has the authority to manage all child workspaces for all users. User with `Administrator` role can create and manage only his own child workspaces. Users which have just `Template designer` role have no access to the child workspaces management.
 
-img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.001.png').default}
+To create child workspace go to `Settings → Child workspaces` in the root workspace and click `Create new workspace` button.
+
+<p align="center">
+   <img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.002.png').default} />;
+</p>
 
 Then you’ll be asked to provide child workspace name, alias and time zone: 
 
-img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.002.png').default}
+<p align="center">
+   <img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.003.png').default} />;
+</p>
 
 And on the next step to provide a license:
 
-img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.003.png').default}
+<p align="center">
+   <img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.004.png').default} />;
+</p>
 
-Each child workspace must have its own API instance, so here we should provide its name and url on this step.
+Each child workspace must have its own API instance, so on this step we should provide name and url of the instance.
 
-img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.004.png').default}
+<p align="center">
+   <img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.005.png').default} />;
+</p>
 
 If user has several instances attached, he should choose one that will be connected to the child workspace development stage. 
 After the successful connection of API instance we can finally finish our child workspace creation. 
 
-img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.005.png').default}
+<p align="center">
+   <img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.006.png').default} />;
+</p>
 
-We can open our new child workspace as soon as its created.
+We can open our new child workspace as soon as it's created.
 
-img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.006.png').default}
+<p align="center">
+   <img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.007.png').default} />;
+</p>
 
-If we don’t want to open it immediately, we can access it later through child workspace settings option `Open child workspace.`
+If we don’t want to open it immediately, we can access it later through child workspace settings option `Open child workspace`
 
-img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.007.png').default}
+<p align="center">
+   <img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.008.png').default} />;
+</p>
 
 Or by clicking on the main workspace name at the top of the page and choosing our child workspace: 
 
-img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.008.png').default}
+<p align="center">
+   <img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.009.png').default} />;
+</p>
 
 ## Add users to the child workspace
 
-The user who created the child workspace automatically becomes a global administrator of this workspace. We can add users to the child workspace just as we did in the root workspace, by going to `Settings → Users list.` and clicking `Add user.` 
+The user who created the child workspace automatically becomes a global administrator of this workspace. As was mentioned before, global administrator of the child workspace can fully manage this workspace. If we want other users to be able to manage some workspace, they must have `Update workspace data` permission in this workspace.
+We can add users to the child workspace just as we did in the root workspace, by going to `Settings → Users list` and clicking `Add user` 
 
-img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.009.png').default}
+<p align="center">
+   <img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.010.png').default} />;
+</p>
 
-Additionally, we can delegate users from the root workspace, by clicking corresponding option in the settings `Manage delegated users.` in the root workspace.
+Additionally, we can delegate users from the root workspace, by clicking corresponding option in the settings `Manage delegated users` in the root workspace. To delegete users from the root workspace user must have `Edit other users' workspace metadata` permission. 
+Additional permissions can be assigned to the user in the root workspace in `Settings → Users → Security roles` setting by the global administrator.
 
-img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.010.png').default}
+<p align="center">
+   <img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.011.png').default} />;
+</p>
 
 And then we can assign or unassign roles in the child workspace to the users from the root workspace. 
 
-img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.011.png').default}
+<p align="center">
+   <img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.012.png').default} />;
+</p>
 
 ## Delete child workspace
 
-We can also delete child workspace by clicking `Delete child workspace.` in the child workspace settings.
+We can also delete child workspace by clicking `Delete child workspace` in the child workspace settings.
 
-img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.012.png').default}
+<p align="center">
+   <img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.013.png').default} />;
+</p>
 
 If a child workspace contains resources of any type: templates, data sources, and so on, it cannot be deleted. In this case, a corresponding message will be shown.
 
-img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.013.png').default}
+<p align="center">
+   <img src={require('./265fed61-26ee-44fd-b444-30e9e581410a.014.png').default} />;
+</p>
 
-To delete such workspace user must clear all such resources from workspace.
+To delete such workspace user must clear all such resources from the workspace.
