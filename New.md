@@ -7,7 +7,7 @@ displayed_sidebar: managerSideBar
 
 Promotion path allows users to efficiently manage their templates and instances.
 
-Let’s say we’re working on a set of templates, some of them are still in development process and others are ready for production. To distinguish between those templates we can add first ones to Development and the rest to Production stages respectively. Each stage has their own instances, so by adding templates to different stages we’re also separating workload between instances. 
+Let’s say we’re working on a set of templates and some of them are still in development process and others are ready for production. To distinguish between those templates we can add first ones to Development and the rest to Production stages respectively. Each stage has their own instances, so by adding templates to different stages we’re also separating workload between instances. 
 
 ## Promotion path creation
 
