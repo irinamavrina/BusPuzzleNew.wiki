@@ -1,4 +1,9 @@
-# Fluent Manager promotion path
+---
+id: ManagerPromotionPath
+title: 'Fluent Manager Promotion path'
+sidebar_label: 'Promotion path'
+displayed_sidebar: managerSideBar
+---
 
 Promotion path allows users to efficiently manage their templates and instances.
 
