@@ -5,9 +5,10 @@ sidebar_label: 'Promotion path'
 displayed_sidebar: managerSideBar
 ---
 
-Promotion path allows users to efficiently manage their templates and instances.
+Promotion path is a feature that enables users to organize their templates and instances according to their own criteria and preferences. It allows users to create custom stages and assign templates to each stage. This way, users can easily group and manage their templates based on different factors, such as production readiness, geographic location, target audience, etc.
 
-Let’s say we’re working on a set of templates and some of them are still in development process and others are ready for production. To distinguish between those templates we can add first ones to Development and the rest to Production stages respectively. Each stage has their own instances, so by adding templates to different stages we’re also separating workload between instances. 
+Let’s say we’re working on a set of templates and some of them are still in development process and others are ready for production. To distinguish between those templates we can add first ones to Development and the rest to Production stages respectively.
+Each stage has its own set of instances, which are isolated from each other. This means that users can perform different tasks and experiments on different stages without affecting the performance or functionality of the other stages. Promotion path also facilitates the transfer of templates from one stage to another, as well as the synchronization of instances across stages. By using promotion path, users can manage their templates and instances more flexibly and conveniently.
 
 ## Promotion path creation
 
@@ -21,29 +22,30 @@ We can create as much stages as we want, but first we need to check if we have e
 
 ![](5c635263-cde0-4653-9dee-c339f85cac16.002.png)
 
-We have here two instances and we can see that the second one has already been added to the Development stage as it’s marked in `Promotion path` bar. We can add more instances by clicking `Connect instance +` button. After that we will be required to provide instance name and instance API URL.
+We can see the instances that we have connected to our workspace in the table. Each instance has a `Promotion path` column that shows which stage it belongs to. If the `Promotion path` column is empty, then the instance doesn’t belong to any stage. We can connect as many instances as we want by clicking `Connect instance +`. Then we need to enter the instance name and API URL.
+
 
 ![](5c635263-cde0-4653-9dee-c339f85cac16.003.png)
 
-After we have enough instances we can create new stages, this can be done by pressing `Add stage +` button on `Promotion path` page. 
+Once we have connected the instances that we need, we can create new stages to organize them. To do this, we can go to the `Promotion path` page and click `Add stage +`. This will open a dialog where we can name our new stage and choose which instances to include in it.
 
 ![](5c635263-cde0-4653-9dee-c339f85cac16.004.png)
 
-We will be asked to provide only stage name and then the instance will be created. 
+We only need to enter the name of our new stage and click `Create`. This will create a new stage with no instances in it.
 
 ![](5c635263-cde0-4653-9dee-c339f85cac16.005.png)
 
-As stages cannot be empty we must add at least one instance to our new Production stage. We can do this by clicking Add instance + button.
+As stages cannot be empty we must add at least one instance to our new stage. We can do this by clicking `Add instance +` button.
 
 ![](5c635263-cde0-4653-9dee-c339f85cac16.006.png)
 
-Here we can choose from our connected instances but note that we can’t select an instance that has already been added to the other stage.
+Here we can choose from our connected instances, but note that we can’t select an instance that has already been added to the another stage.
 
 ![](5c635263-cde0-4653-9dee-c339f85cac16.007.png)
 
 ![](5c635263-cde0-4653-9dee-c339f85cac16.008.png)
 
-As it’s not a default stage we can add more than one instance to it.
+Unlike the default stage, we can add multiple instances to our new stage. This can help us distribute the workload if we want.
 
 ![](5c635263-cde0-4653-9dee-c339f85cac16.009.png)
 
@@ -57,7 +59,7 @@ To see the detailed history of template versions we can go to the `Version histo
 
 ![](5c635263-cde0-4653-9dee-c339f85cac16.011.png)
 
-To promote template on the next stage click three dots on the right bar and choose `Promote version option`.
+If we want to move some specific template version to some stage, we can click the three dots on the right side of the bar and choose the `Promote version` option.
 
 ![](5c635263-cde0-4653-9dee-c339f85cac16.012.png)
 
@@ -69,10 +71,13 @@ After we choose a stage we can see that the `Deployment status` of the template 
 
 ![](5c635263-cde0-4653-9dee-c339f85cac16.014.png)
 
-We can also rollback a version of the template by choosing `Roll back to version` option.
+When we promote template to a stage, it is being deployed to all instances on this particular stage. And our template is now available for preview generation on these engines.
+To return our template back to the default stage, we can simply promote it back to the Development stage.
 
-![](5c635263-cde0-4653-9dee-c339f85cac16.015.png)
+Let's assume we have first version of a template on default stage and the second version on another stage, for example let's call it Production stage.
 
-We now have two versions of the template: the first one on Production stage and the second on the Development stage. 
+![](5c635263-cde0-4653-9dee-c339f85cac16.014.png)
+
+If we to promote first version from Development to Production stage we will see that the second version of a template that has already been on Production stage moved to Development stage. 
 
 ![](5c635263-cde0-4653-9dee-c339f85cac16.016.png)
